@@ -1,1 +1,1 @@
-Welcome to the CMPUT301W16T13 wiki!
+Welcome to the Thirteam(Team 13) wiki!
