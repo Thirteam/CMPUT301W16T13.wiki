@@ -1,6 +1,7 @@
 ## Terminology:
 * Owner: Person who owns the textbooks
 * Borrower: Person who bids on textbooks to be borrowed
+* User: Owner or Borrower.
 * Due Date: Deadline for when an item can be returned
 * Category: The type of textbook (i.e. Geology)
 * Edition: a particular version of a book ([Merriam Webster](http://www.merriam-webster.com/dictionary/Edition))
