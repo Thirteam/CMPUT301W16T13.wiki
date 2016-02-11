@@ -1,4 +1,4 @@
-To be done by project part 4:
+# To be done by project part 4:
 
 	UC 01.01.01: AddTextbook
 	UC 01.02.01: ViewAllTextbooksOwner
@@ -18,10 +18,13 @@ To be done by project part 4:
 	UC 06.01.01: ViewBorrowing
 	UC 06.02.01: ViewBorrowed
 
-To be later done in project part 5:
+# To be later done in project part 5:
 
 	UC 01.03.01: ViewSingleTextbookOwner
 	UC 01.04.01: EditTextbook
 	UC 05.03.01: NewBidNotification
 	UC 07.01.01: ReturningStatus
 	UC 08.01.01: NewBooksPush
+
+# Updates:
+* 1.0: Initial Release Plan
