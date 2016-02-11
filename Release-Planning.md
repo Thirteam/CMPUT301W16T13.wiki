@@ -1,4 +1,5 @@
 To be done by project part 4:
+
 	UC 01.01.01: AddTextbook
 	UC 01.02.01: ViewAllTextbooksOwner
 	UC 01.05.01: DeleteTextbook
@@ -18,6 +19,7 @@ To be done by project part 4:
 	UC 06.02.01: ViewBorrowed
 
 To be later done in project part 5:
+
 	UC 01.03.01: ViewSingleTextbookOwner
 	UC 01.04.01: EditTextbook
 	UC 05.03.01: NewBidNotification
