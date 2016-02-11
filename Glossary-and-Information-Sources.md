@@ -3,7 +3,7 @@
 * Borrower: Person who bids on textbooks to be borrowed
 * Due Date: Deadline for when an item can be returned
 * Category: The type of textbook (i.e. Geology)
-* Edition: The version of the textbook
+* Edition: a particular version of a book ([Merriam Webster](http://www.merriam-webster.com/dictionary/Edition))
 * Author: The person(s) who wrote the textbook
 * Title: The name of the textbook
 
