@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/BRgFQSX.jpg)
-# Last Updated: Feb 22, 2016
+### Last Updated: Feb 22, 2016
 ***
 # Full Resolution Image:
 http://imgur.com/BRgFQSX
