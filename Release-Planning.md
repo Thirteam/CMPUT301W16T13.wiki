@@ -28,3 +28,4 @@
 
 ### Updates:
 * 1.0: Initial Release Plan
+* 1.1: Changed requirements to move bids/borrowed to part 5
