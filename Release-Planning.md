@@ -25,7 +25,10 @@
 	UC 06.02.01: ViewBorrowed
 	UC 07.01.01: ReturningStatus
 	UC 08.01.01: NewBooksPush
+        UC 09.01.01: AttachPhoto
+        UC 10.01.01: Location
 
 ### Updates:
 * 1.0: Initial Release Plan
 * 1.1: Changed requirements to move bids/borrowed to part 5
+* 1.2: Added New UC
