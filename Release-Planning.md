@@ -25,7 +25,7 @@
 	UC 06.02.01: ViewBorrowed
 	UC 07.01.01: ReturningStatus
 	UC 08.01.01: NewBooksPush
-        UC 09.01.01: AttachPhoto 
+        UC 09.01.01: AttachPhoto
         UC 10.01.01: Location
 
 ### Updates:
