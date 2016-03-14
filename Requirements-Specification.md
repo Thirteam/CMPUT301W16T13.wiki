@@ -21,7 +21,7 @@
 ![](http://i68.tinypic.com/n19l5l.jpg)
 ![](http://i65.tinypic.com/2lmp0ns.jpg)
 ![](http://i63.tinypic.com/2ql8r6a.jpg)
-![](http://i63.tinypic.com/2n80t45.jpg)
+![](http://i67.tinypic.com/2z9bl3s.png)
 
 ### Source Document
 [Requirements Specification Document](https://docs.google.com/document/d/15DOhV_7qA1UwQdZ80t5ZZ3Tk0YdJGGI9nrNDP7uK9VE/edit?usp=sharing)
