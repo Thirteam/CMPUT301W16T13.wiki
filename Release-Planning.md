@@ -28,6 +28,20 @@
 	UC 09.01.01: AttachPhoto
 	UC 10.01.01: Location
 
+### Finished UC:
+* UC 01.01.01
+* UC 01.02.01
+* UC 01.05.01
+* UC 02.01.01
+* UC 03.01.01
+* UC 03.02.01
+* UC 03.03.01
+
+* UC 01.03.01
+
+### Somewhat Done UC:
+* UC 06.01.01 (View functions but no implementation)
+
 ### Updates:
 * 1.0: Initial Release Plan
 * 1.1: Changed requirements to move bids/borrowed to part 5
