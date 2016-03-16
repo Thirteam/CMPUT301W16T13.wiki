@@ -13,3 +13,18 @@ runqi: continuing  on UI test
 fred: model test
 Jack: done for the code
 zijin: fix UML, ui exam
+
+March 15
+
+1.what did we do last week
+Jayden:elastic searching work; kind of busy last week
+Fred:finish almost all usecase
+Weiling:userprofile activity finished and finished javadoc
+Runqi:finish all tests 
+Zijin:redo UML diagram and finished
+2. what will we do next week
+Jayden:still try to help others
+Fred:fix structure
+Weiling:continue finish somthing else
+Runqi:help others
+Zijin: continue on UML
