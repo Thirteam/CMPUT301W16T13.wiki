@@ -22,6 +22,7 @@ Fred:finish almost all usecase
 Weiling:userprofile activity finished and finished javadoc
 Runqi:finish all tests 
 Zijin:redo UML diagram and finished
+
 2. what will we do next week
 Jayden:still try to help others
 Fred:fix structure
