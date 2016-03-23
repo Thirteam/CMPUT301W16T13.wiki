@@ -8,7 +8,7 @@ runqi: do something about UI test; still working; still try to understand the fu
 
 fred: Do UI; finished; easy;
 
-jack: coding usecase; finished;
+David: coding usecase; finished;
 
 zijin: fix UI, usercase6, change some UML;
 
@@ -20,7 +20,7 @@ runqi: continuing  on UI test;
 
 fred: model test;
 
-Jack: done for the code;
+David: done for the code;
 
 zijin: fix UML, ui exam;
 
@@ -33,7 +33,7 @@ Jayden:elastic searching work; kind of busy last week;
 
 Fred:finish almost all usecase;
 
-Weiling:userprofile activity finished and finished javadoc;
+David:userprofile activity finished and finished javadoc;
 
 Runqi:finish all tests ;
 
@@ -45,8 +45,61 @@ Jayden:still try to help others;
 
 Fred:fix structure;
 
-Weiling:continue finish something else;
+David:continue finish something else;
 
 Runqi:help others;
 
 Zijin: continue on UML;
+
+March 22
+
+1.what did we do last week:
+
+jayden: nothing; 
+
+runqi: nothing;
+
+fred: refactor the code(remove some code);
+
+David: reading the code and try to make java doc
+
+zijin: fix some UML diagrams and model
+
+2.what will we do next week:
+
+jayden: make delete textbook and other function, sorting the search function
+
+runqi: still wait for helping others
+
+fred: bit function
+
+David: still doing the Java doc
+
+zijin: still working on it 
+
+
+March 29
+
+1.what did we do last week:
+
+Jayden:
+
+Fred:
+
+David:
+
+Runqi:
+
+Zijin:
+
+2.what will we do next week:
+
+Jayden:
+
+Fred:
+
+David:
+
+Runqi:
+
+Zijin:
