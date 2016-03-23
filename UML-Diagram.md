@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/QW2QAPd.jpg)
 ### Last Updated: Mar 22, 2016
-Changes: Changed Method -> Model
+Changes: redo most models, activities and controllers based on code from part4.
 ***
 # Full Resolution Image:
 http://imgur.com/QW2QAPd
