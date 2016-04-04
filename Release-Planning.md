@@ -37,12 +37,26 @@
 * UC 03.02.01
 * UC 03.03.01
 * UC 01.03.01
-
-### Somewhat Done UC:
-* UC 06.01.01 (View functions but no implementation)
+* UC 04.01.01
+* UC 04.02.01
+* UC 01.04.01
+* UC 05.01.01
+* UC 05.02.01
+* UC 05.03.01
+* UC 05.04.01
+* UC 05.05.01
+* UC 05.06.01
+* UC 05.07.01
+* UC 06.01.01
+* UC 06.02.01
+* UC 07.01.01
+* UC 08.01.01
+* UC 09.01.01
+* UC 10.01.01
 
 ### Updates:
 * 1.0: Initial Release Plan
 * 1.1: Changed requirements to move bids/borrowed to part 5
 * 1.2: Added New UC
 * 1.3: Added Finished features list.
+* 1.4: Updated finished features for part 5
