@@ -54,9 +54,17 @@
 * UC 09.01.01
 * UC 10.01.01
 
+### Release Planning for Future:
+* Bugfixes, primarily to avoid crashing
+* Better polish, a clearer identity
+* Refactor some more code
+* Remove code that is not used
+* Optimize certain aspects of the program (Pulling/Pushing from ElasticSearch)
+
 ### Updates:
 * 1.0: Initial Release Plan
 * 1.1: Changed requirements to move bids/borrowed to part 5
 * 1.2: Added New UC
 * 1.3: Added Finished features list.
 * 1.4: Updated finished features for part 5
+* 1.5: Added a theoretical part 6 release plan
