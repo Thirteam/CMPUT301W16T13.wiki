@@ -1,6 +1,7 @@
 TextbookHub uses the following third party software:
 
 **JEST Droid Client with ElasticSearch**
+
 [Link To JEST Droid](https://github.com/searchbox-io/Jest/blob/master/jest/README.md)
 
 **MapBox for Android**
